@@ -1,0 +1,15 @@
+include: package:flutter_lints/analysis.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+
+linter:
+  rules:
+    - prefer_const_constructors
+    - prefer_const_literals_to_create_immutables
+    - avoid_print
+    - unnecessary_const
+    - unnecessary_new
